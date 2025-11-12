@@ -1,0 +1,624 @@
+/* VARIABLES DE COLOR */
+
+:root {
+  --primary-color: #fc09a7;
+  --secondary-color: #8b0469;
+  --background-light: #fafafa;
+  --text-dark: #333;
+  --text-gray: #555;
+}
+
+/* ANIMACIÓN GENERAL */
+
+@keyframes fadeIn {
+
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+
+}
+
+
+body {
+
+  font-family: 'Calibri', 'Sans-Serif';
+  margin: 0;
+  padding: 0;
+  background-color: var(--background-light);
+  animation: fadeIn 0.8s ease-in-out;
+
+}
+
+a {
+
+  text-decoration: none;
+  display: inline;
+  color: black;
+
+}
+
+/* ====================== */
+/* HEADER  */
+/* ====================== */
+
+header {
+
+  width: 100%;
+  height: 50px;
+  display: block;
+
+}
+
+header .header-icons-container {
+
+  width: 100%;
+  height: 50px;
+  display: grid;
+  background-color: var(--primary-color);
+
+}
+
+
+header .header-icons-container .icons {
+
+  width: 300px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  justify-self: end;
+  margin-right: 20px;
+}
+
+header .icons span {
+  color: #fff;
+}
+
+/* ====================== */
+/* LOGO DE NAVEGACIÓN (Blogs) */
+/* ====================== */
+
+.nav-logo-container {
+
+    width: 100%;
+    background-color: var(--background-light);
+    display: flex;
+    justify-content: flex-start; /* Alineación a la izquierda */
+    align-items: center;
+    padding-left: 20px;
+
+}
+
+.top-logo-img {
+
+    height: 60px;
+    width: auto;
+    display: block;
+
+}
+
+/* ====================== */
+/* HOME (SPLIT SCREEN) */
+/* ====================== */
+.home-main {
+
+    /* División 1 parte (logo) y 2 partes (contenido) */
+
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    min-height: calc(100vh - 110px);
+    margin: 0;
+    padding: 0;
+
+}
+
+/* Lado Izquierdo: Fondo Blanco y Logo */
+
+.split-left {
+
+    background-color: var(--background-light);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.split-logo-center {
+
+    width: 90%;
+    max-width: 400px;
+    height: auto;
+    opacity: 0.8;
+
+}
+
+/* Lado Derecho: Contenido con Imagen de Fondo */
+
+.split-right {
+
+    background-image: url('/HTML/assets/img/imagen-fondo-blog.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    /* Centrar el contenido (texto y botón) */
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+
+}
+
+
+.home-main-text {
+
+    font-family: 'Calibri', 'Sans-Serif';
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: 5px;
+    color: #fff;
+    text-align: center;
+    background-color: #fc09a78f;
+    margin-bottom: 20px;
+    padding: 10px 20px;
+    border-radius: 10px;
+
+}
+
+
+.home-main-button {
+
+    width: 110px;
+    height: 50px;
+    background-color: var(--primary-color);
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 10px;
+    text-align: center;
+    align-content: center;
+    color: white;
+    transition: all 0.3s ease;
+
+}
+
+
+.home-main-button:hover {
+
+    background-color: var(--secondary-color);
+    transform: translateY(-3px);
+
+}
+
+
+/* ====================== */
+/* BLOG LIST PAGE */
+/* ====================== */
+
+.blogs-main {
+
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 50px 0;
+  font-family: 'Calibri', 'Sans-Serif';
+
+}
+
+.section-title {
+
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  color: var(--primary-color);
+
+}
+
+/* --- NOTICIA PRINCIPAL --- */
+
+.main-post-container {
+
+  padding-bottom: 50px;
+  border-bottom: 1px solid #ddd;
+
+}
+
+.main-post {
+
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  padding: 0 20px;
+
+}
+
+.main-post-image {
+
+  flex: 1 1 400px; 
+  min-width: 300px;
+  max-width: 500px;
+  height: 350px;
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+
+}
+
+
+.main-post-image img {
+
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+
+}
+
+
+.main-post-info {
+
+  flex: 1 1 450px;
+  min-width: 300px;
+  max-width: 600px;
+
+}
+
+
+.main-post-info h3 {
+
+  font-size: 28px;
+  font-weight: 900;
+  margin: 0 0 15px 0;
+  color: var(--text-dark);
+
+}
+
+
+.main-post-info p {
+
+  line-height: 1.6;
+  color: var(--text-gray);
+  margin-bottom: 20px;
+  text-align: justify;
+
+}
+
+
+.main-post-button {
+
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: var(--primary-color);
+  color: white;
+  font-weight: 700;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+
+}
+
+
+.main-post-button:hover {
+
+  background-color: var(--secondary-color);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+
+}
+
+
+/* --- GRID DE POSTEOS --- */
+
+.posts-grid-container {
+
+  padding-top: 50px;
+  text-align: center;
+
+}
+
+.posts-grid {
+
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+
+}
+
+.post-card {
+
+  text-align: left;
+  background-color: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+
+}
+
+
+.post-card:hover {
+
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+
+}
+
+.post-card-image {
+
+  width: 100%;
+  height: 180px;
+  background-color: #eee;
+  margin-bottom: 15px;
+  overflow: hidden;
+
+}
+
+.post-card-image img {
+
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+
+}
+
+.post-card h3 {
+
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0 15px 10px 15px;
+
+}
+
+.post-card p {
+
+  font-size: 14px;
+  color: var(--text-gray);
+  line-height: 1.4;
+  margin: 0 15px 15px 15px;
+
+}
+
+
+.post-card-button {
+
+  display: inline-block;
+  margin: 0 15px 20px 15px;
+  padding: 5px 10px;
+  border: 1px solid var(--primary-color);
+  color: var(--primary-color);
+  font-weight: 500;
+  font-size: 12px;
+  transition: background-color 0.3s, color 0.3s;
+
+}
+
+.post-card-button:hover {
+
+  background-color: var(--primary-color);
+  color: white;
+
+}
+
+
+
+/* ====================== */
+/* POST INDIVIDUAL */
+/* ====================== */
+
+.post-detail-main {
+
+  max-width: 750px;
+  margin: 80px auto;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation: fadeIn 1s ease;
+
+}
+
+.post-featured-image-container {
+
+  width: 100%;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+  margin-bottom: 40px;
+
+}
+
+
+.post-featured-image-container:hover {
+
+  transform: scale(1.02);
+
+}
+
+
+.post-featured-image-container img {
+
+  width: 100%;
+  display: block;
+
+}
+
+
+.post-article {
+
+  background: #fff;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+  line-height: 1.7;
+  color: var(--text-dark);
+
+}
+
+
+
+.post-category {
+
+  color: var(--secondary-color);
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+
+}
+
+
+.post-title {
+
+  font-size: 2rem;
+  margin-bottom: 25px;
+  color: #222;
+
+}
+
+
+.post-body p {
+
+  margin-bottom: 15px;
+  text-align: justify;
+
+}
+
+
+/* LINKS INTERNOS */
+
+.post-body a {
+
+  color: var(--primary-color);
+  text-decoration: none;
+  border-bottom: 2px solid var(--primary-color);
+
+}
+
+/* ====================== */
+/* FOOTER */
+/* ====================== */
+
+footer {
+
+    width: 100%;
+    background-color: var(--text-dark); /* Fondo oscuro */
+    color: white;
+    font-family: 'Calibri', 'Sans-Serif';
+    padding-top: 40px;
+
+}
+
+
+.footer-grid-container {
+
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-bottom: 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+
+}
+
+
+.footer-column h3 {
+
+    font-size: 18px;
+    color: var(--primary-color); /* Títulos en el color rosa principal */
+    margin-bottom: 20px;
+    font-weight: 700;
+
+}
+
+.footer-column p {
+
+    font-size: 14px;
+    line-height: 1.6;
+    color: #ccc;
+
+}
+
+
+.footer-column ul {
+
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+}
+
+
+.footer-column li {
+
+    margin-bottom: 10px;
+
+}
+
+
+.footer-column a {
+
+    color: #ccc;
+    font-size: 14px;
+    transition: color 0.3s ease;
+
+}
+
+
+.footer-column a:hover {
+
+    color: var(--primary-color);
+
+}
+
+/* Iconos Sociales en Footer */
+
+.footer-social-icons {
+
+    margin-top: 15px;
+
+}
+
+
+.footer-social-icons a {
+
+    margin-right: 15px;
+
+}
+
+
+.footer-social-icons span {
+
+    color: white;
+    font-size: 20px;
+    transition: color 0.3s ease;
+
+}
+
+
+.footer-social-icons span:hover {
+
+    color: var(--primary-color);
+
+}
+
+
+/* Sección de Copyright */
+
+.footer-copy {
+
+    text-align: center;
+    padding: 15px 0;
+    border-top: 1px solid #444; /* Línea divisoria sutil */
+
+}
+
+.footer-copy p {
+
+    margin: 0;
+    font-size: 12px;
+    color: #999;
+
+}
